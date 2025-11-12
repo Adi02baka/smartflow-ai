@@ -1,0 +1,12 @@
+{
+  "name": "smartflow-ai",
+  "version": "1.0.0",
+  "description": "SmartFlow AI - AI-powered playlist arranger using Spotify",
+  "scripts": {
+    "convex:dev": "convex dev"
+  },
+  "devDependencies": {
+    "convex": "^1.28.2"
+  }
+}
+

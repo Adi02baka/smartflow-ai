@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/build/
+frontend/dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Convex
+convex/_generated/
+convex/.env.local
+
+# Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Tokens and secrets
+backend/tokens.json
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

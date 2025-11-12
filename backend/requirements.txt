@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+spotipy
+pandas
+numpy
+scipy
+python-dotenv
+sentence-transformers
+# openai  # Removed: SmartFlow AI now uses Mixtral 8x7B via Ollama as the main AI core
+
